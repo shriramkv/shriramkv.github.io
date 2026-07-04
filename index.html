@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shriram Kris Vasudevan — AI Leader, Author & Inventor</title>
+<meta name="description" content="Dr. Shriram Kris Vasudevan — GenAI & Agentic AI leader, author of 54+ books, 35+ patents filed, TEDx speaker, Microsoft MVP, Docker Captain, and Accenture Senior Manager.">
+<meta name="author" content="Shriram Kris Vasudevan">
+<link rel="canonical" href="https://shriramkv.github.io/">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shriram Kris Vasudevan — AI Leader, Author & Inventor">
+<meta property="og:description" content="GenAI & Agentic AI leader · 54+ books · 35+ patents · TEDx speaker · Microsoft MVP · Docker Captain.">
+<meta property="og:url" content="https://shriramkv.github.io/">
+<meta property="og:image" content="https://shriramkv.github.io/assets/og-cover.png">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shriram Kris Vasudevan — AI Leader, Author & Inventor">
+<meta name="twitter:description" content="GenAI & Agentic AI leader · 54+ books · 35+ patents · TEDx speaker.">
+<meta name="twitter:image" content="https://shriramkv.github.io/assets/og-cover.png">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='bold' fill='%23c8933a' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0a0a0a;
+    --paper: #f5f0e8;
+    --gold: #c8933a;
+    --gold-light: #e8b86d;
+    --rust: #8b3a2a;
+    --sage: #3d5a4e;
+    --cream: #faf7f2;
+    --border: rgba(10,10,10,0.12);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Mono', monospace;
+    background: var(--paper);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+
+  /* NOISE TEXTURE */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.5;
+  }
+
+  /* HEADER */
+  header {
+    position: relative;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-bottom: 2px solid var(--ink);
+    overflow: hidden;
+  }
+
+  .header-left {
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 2px solid var(--ink);
+    position: relative;
+  }
+
+  .header-right {
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: var(--ink);
+    color: var(--paper);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header-right::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(200,147,58,0.3) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .nav-brand {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0.5;
+  }
+
+  .hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(52px, 7vw, 96px);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+  }
+
+  .hero-name span {
+    display: block;
+    color: var(--gold);
+  }
+
+  .hero-descriptor {
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    margin-top: 32px;
+    line-height: 2;
+  }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: rgba(245,240,232,0.15);
+    border: 1px solid rgba(245,240,232,0.2);
+    margin-bottom: 48px;
+  }
+
+  .stat-box {
+    padding: 24px;
+    background: rgba(10,10,10,0.4);
+  }
+
+  .stat-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.5;
+    margin-top: 8px;
+  }
+
+  .hero-tagline {
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: 0.7;
+    max-width: 360px;
+  }
+
+  /* TICKER */
+  .ticker {
+    background: var(--gold);
+    padding: 12px 0;
+    overflow: hidden;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+  }
+
+  .ticker-track {
+    display: flex;
+    gap: 48px;
+    animation: ticker 30s linear infinite;
+    white-space: nowrap;
+  }
+
+  .ticker-item {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  @keyframes ticker {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* SECTIONS */
+  section {
+    border-bottom: 2px solid var(--ink);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 60px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section-number {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    opacity: 0.4;
+    font-family: 'DM Mono', monospace;
+  }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* CREDENTIALS GRID */
+  .credentials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .credential-card {
+    padding: 40px;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .credential-card:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .credential-card:hover .cred-icon { color: var(--gold); }
+  .credential-card:hover .cred-org { opacity: 0.5; }
+
+  .cred-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+    display: block;
+    transition: color 0.3s;
+  }
+
+  .cred-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+
+  .cred-org {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.5;
+    transition: opacity 0.3s;
+  }
+
+  /* BOOKS SECTION */
+  .books-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .books-sidebar {
+    padding: 60px;
+    border-right: 2px solid var(--ink);
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .books-sidebar h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--gold);
+    margin-bottom: 24px;
+  }
+
+  .books-list {
+    padding: 60px;
+  }
+
+  .book-item {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    transition: all 0.2s;
+  }
+
+  .book-item:hover {
+    padding-left: 16px;
+  }
+
+  .book-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 700;
+    flex: 1;
+  }
+
+  .book-publisher {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.5;
+    white-space: nowrap;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 4px 10px;
+    font-family: 'DM Mono', monospace;
+  }
+
+  /* PATENTS */
+  .patents-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    min-height: 300px;
+  }
+
+  .patent-box {
+    padding: 48px;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .patent-box:last-child { border-right: none; }
+  .patent-box:nth-child(2) { background: var(--sage); color: var(--paper); }
+  .patent-box:nth-child(2) .patent-num { color: var(--gold-light); }
+
+  .patent-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--gold);
+  }
+
+  .patent-label {
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    line-height: 1.6;
+  }
+
+  /* SPEAKING */
+  .speaking-marquee {
+    padding: 48px 60px;
+    overflow: hidden;
+  }
+
+  .speaking-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .speaking-tag {
+    border: 1px solid var(--ink);
+    padding: 8px 16px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: all 0.2s;
+    cursor: default;
+  }
+
+  .speaking-tag:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .speaking-tag.featured {
+    background: var(--gold);
+    border-color: var(--gold);
+    font-weight: 600;
+  }
+
+  /* YOUTUBE */
+  .youtube-block {
+    background: var(--rust);
+    color: var(--paper);
+    padding: 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .yt-big {
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--gold-light);
+  }
+
+  .yt-details {
+    display: grid;
+    gap: 24px;
+  }
+
+  .yt-stat {
+    border-top: 1px solid rgba(245,240,232,0.2);
+    padding-top: 16px;
+  }
+
+  .yt-stat-val {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+  }
+
+  .yt-stat-key {
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.5;
+  }
+
+  /* FOOTER CTA */
+  .footer-cta {
+    padding: 80px 60px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 40px;
+    background: var(--cream);
+  }
+
+  .footer-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1.1;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    padding: 14px 24px;
+    transition: all 0.2s;
+    font-family: 'DM Mono', monospace;
+  }
+
+  .footer-link:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .footer-link.primary {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--ink);
+  }
+
+  .footer-link.primary:hover {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+
+  /* RESEARCH BAR */
+  .research-bar {
+    display: flex;
+    overflow: hidden;
+  }
+
+  .research-cell {
+    flex: 1;
+    padding: 32px 40px;
+    border-right: 1px solid var(--border);
+    text-align: center;
+  }
+
+  .research-cell:last-child { border-right: none; }
+
+  .research-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .research-label {
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.5;
+    margin-top: 4px;
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate {
+    animation: fadeUp 0.8s ease forwards;
+    opacity: 0;
+  }
+
+  .delay-1 { animation-delay: 0.1s; }
+  .delay-2 { animation-delay: 0.3s; }
+  .delay-3 { animation-delay: 0.5s; }
+  .delay-4 { animation-delay: 0.7s; }
+
+  @media (max-width: 768px) {
+    header { grid-template-columns: 1fr; }
+    .header-right { min-height: 50vh; }
+    .credentials-grid { grid-template-columns: 1fr; }
+    .books-layout { grid-template-columns: 1fr; }
+    .patents-section { grid-template-columns: 1fr; }
+    .youtube-block { grid-template-columns: 1fr; }
+    .footer-cta { grid-template-columns: 1fr; }
+    .research-bar { flex-direction: column; }
+    .header-left, .header-right { padding: 40px; }
+    .section-header { padding: 20px 40px; }
+    .speaking-marquee, .books-list, .books-sidebar { padding: 40px; }
+  }
+
+  /* ---- STICKY NAV (added) ---- */
+  .site-nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 32px;
+    background: rgba(245,240,232,0.82);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    transform: translateY(-100%);
+    transition: transform 0.4s ease;
+  }
+  .site-nav.visible { transform: translateY(0); }
+  .site-nav .nav-logo {
+    font-family: 'Playfair Display', serif; font-weight: 900;
+    font-size: 18px; color: var(--ink); text-decoration: none; letter-spacing: 0.02em;
+  }
+  .site-nav .nav-logo span { color: var(--gold); }
+  .site-nav .nav-menu { display: flex; gap: 22px; align-items: center; }
+  .site-nav .nav-menu a {
+    font-family: 'DM Mono', monospace; font-size: 12px; color: var(--ink);
+    text-decoration: none; opacity: 0.65; transition: opacity 0.2s; white-space: nowrap;
+  }
+  .site-nav .nav-menu a:hover { opacity: 1; }
+  .site-nav .nav-cta {
+    border: 1px solid var(--ink); padding: 7px 14px; opacity: 1 !important;
+    background: var(--ink); color: var(--paper) !important;
+  }
+  .site-nav .nav-cta:hover { background: var(--gold); border-color: var(--gold); }
+  @media (max-width: 820px) { .site-nav .nav-menu a:not(.nav-cta) { display: none; } }
+
+  /* ---- SCROLL REVEAL (added) ---- */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ---- OPEN-SOURCE PROJECTS (added) ---- */
+  .projects-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+  .project-card {
+    padding: 40px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    display: flex; flex-direction: column; gap: 14px; transition: background 0.25s;
+    text-decoration: none; color: var(--ink); position: relative;
+  }
+  .project-card:hover { background: var(--cream); }
+  .project-card .proj-top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .project-card .proj-name {
+    font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700;
+  }
+  .project-card .proj-arrow { font-size: 18px; opacity: 0.3; transition: transform 0.2s, opacity 0.2s; }
+  .project-card:hover .proj-arrow { opacity: 1; transform: translate(3px,-3px); }
+  .project-card .proj-desc { font-size: 13px; line-height: 1.7; opacity: 0.75; flex: 1; }
+  .project-card .proj-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .project-card .proj-tag {
+    font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.08em;
+    text-transform: uppercase; border: 1px solid var(--border); padding: 3px 8px; opacity: 0.7;
+  }
+  .project-card .proj-badge {
+    font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--paper); background: var(--sage);
+    padding: 3px 8px; align-self: flex-start;
+  }
+
+  /* ---- BACK TO TOP (added) ---- */
+  #toTop {
+    position: fixed; bottom: 24px; right: 24px; z-index: 800;
+    width: 44px; height: 44px; border-radius: 50%; border: none; cursor: pointer;
+    background: var(--ink); color: var(--gold-light); font-size: 18px;
+    opacity: 0; pointer-events: none; transition: opacity 0.3s, transform 0.2s;
+  }
+  #toTop.show { opacity: 1; pointer-events: auto; }
+  #toTop:hover { transform: translateY(-3px); }
+
+  /* ---- ACCESSIBILITY / MOTION (added) ---- */
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+  @media print {
+    .site-nav, #toTop, .ticker { display: none !important; }
+    body::before { display: none; }
+  }
+</style>
+</head>
+<body>
+<nav class="site-nav" id="siteNav" aria-label="Primary">
+  <a href="#top" class="nav-logo">S<span>KV</span></a>
+  <div class="nav-menu">
+    <a href="#credentials">Recognitions</a>
+    <a href="#books">Books</a>
+    <a href="#patents">Patents</a>
+    <a href="#projects">Open Source</a>
+    <a href="#speaking">Speaking</a>
+    <a href="mailto:shriramkv@gmail.com" class="nav-cta">Get in touch</a>
+  </div>
+</nav>
+<span id="top"></span>
+
+<!-- HEADER -->
+<header>
+  <div class="header-left">
+    <div class="nav-brand animate delay-1">Portfolio — Shriram Kris Vasudevan</div>
+
+    <div>
+      <h1 class="hero-name animate delay-2">
+        Shriram
+        <span>Kris</span>
+        Vasudevan
+      </h1>
+      <p class="hero-descriptor animate delay-3">
+        AI & GenAI Leader · Author · Inventor<br>
+        TEDx Speaker · Accenture Senior Manager<br>
+        Microsoft MVP · Docker Captain · Patent Holder
+      </p>
+    </div>
+
+    <div class="animate delay-4">
+      <p style="font-size:11px; letter-spacing:0.1em; text-transform:uppercase; opacity:0.4; margin-bottom:12px;">Contact</p>
+      <p style="font-size:13px;">shriramkv@gmail.com</p>
+      <p style="font-size:13px; opacity:0.6; margin-top:4px;">linkedin.com/in/shriramkvasudevan</p>
+      <div style="display:flex; gap:14px; margin-top:16px; flex-wrap:wrap;">
+        <a href="https://github.com/shriramkv" target="_blank" rel="noopener" style="font-size:12px; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px;">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/shriramkvasudevan/" target="_blank" rel="noopener" style="font-size:12px; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px;">LinkedIn ↗</a>
+        <a href="https://www.youtube.com/c/shriramvasudevan" target="_blank" rel="noopener" style="font-size:12px; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px;">YouTube ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="header-right">
+    <div class="hero-stats">
+      <div class="stat-box">
+        <div class="stat-number" data-count="54" data-suffix="+">0</div>
+        <div class="stat-label">Books Published</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number" data-count="35" data-suffix="+">0</div>
+        <div class="stat-label">Patents Filed</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number" data-count="20" data-suffix="K+">0</div>
+        <div class="stat-label">Developers Trained</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-number">H-18</div>
+        <div class="stat-label">Research H-Index</div>
+      </div>
+    </div>
+
+    <p class="hero-tagline">
+      With 19 years spanning industry, academia, and innovation — I build the AI leaders of tomorrow, author the textbooks that define the field, and deploy enterprise-grade Agentic AI systems at global scale.
+    </p>
+  </div>
+</header>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item">★ Microsoft MVP (Python)</span>
+    <span class="ticker-item">★ Docker Captain</span>
+    <span class="ticker-item">★ Intel Innovator</span>
+    <span class="ticker-item">★ ARM Distinguished Ambassador</span>
+    <span class="ticker-item">★ ACM Distinguished Speaker</span>
+    <span class="ticker-item">★ IBM Rising Champion 2025</span>
+    <span class="ticker-item">★ TEDx Speaker</span>
+    <span class="ticker-item">★ AWS Community Builder</span>
+    <span class="ticker-item">★ Google Cloud Innovator</span>
+    <span class="ticker-item">★ Gemini Certified Faculty</span>
+    <span class="ticker-item">★ NASSCOM External Maker Expert</span>
+    <span class="ticker-item">★ Huawei Developer Expert</span>
+    <!-- duplicate for infinite scroll -->
+    <span class="ticker-item">★ Microsoft MVP (Python)</span>
+    <span class="ticker-item">★ Docker Captain</span>
+    <span class="ticker-item">★ Intel Innovator</span>
+    <span class="ticker-item">★ ARM Distinguished Ambassador</span>
+    <span class="ticker-item">★ ACM Distinguished Speaker</span>
+    <span class="ticker-item">★ IBM Rising Champion 2025</span>
+    <span class="ticker-item">★ TEDx Speaker</span>
+    <span class="ticker-item">★ AWS Community Builder</span>
+    <span class="ticker-item">★ Google Cloud Innovator</span>
+    <span class="ticker-item">★ Gemini Certified Faculty</span>
+    <span class="ticker-item">★ NASSCOM External Maker Expert</span>
+    <span class="ticker-item">★ Huawei Developer Expert</span>
+  </div>
+</div>
+
+<!-- CREDENTIALS -->
+<section id="credentials" class="reveal">
+  <div class="section-header">
+    <span class="section-number">01</span>
+    <span class="section-title">Platform Ambassadorships & Recognitions</span>
+  </div>
+  <div class="credentials-grid">
+    <div class="credential-card">
+      <span class="cred-icon">⚡</span>
+      <div class="cred-title">Microsoft MVP (Python)</div>
+      <div class="cred-org">Microsoft · Global Recognition</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">🐳</span>
+      <div class="cred-title">Docker Captain</div>
+      <div class="cred-org">Docker Inc. · 2026–Present</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">🔵</span>
+      <div class="cred-title">Intel® Innovator & IoT Champion</div>
+      <div class="cred-org">Intel Technology · Asia Pacific Lead</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">💪</span>
+      <div class="cred-title">ARM Distinguished Developer Ambassador</div>
+      <div class="cred-org">ARM · Distinguished Level</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">☁️</span>
+      <div class="cred-title">AWS Community Builder (ML)</div>
+      <div class="cred-org">Amazon Web Services · 2025</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">🌐</span>
+      <div class="cred-title">Google Cloud Innovator</div>
+      <div class="cred-org">Google · Cloud & AI Focus</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">🎤</span>
+      <div class="cred-title">ACM Distinguished Speaker</div>
+      <div class="cred-org">Association for Computing Machinery</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">🏆</span>
+      <div class="cred-title">IBM Rising Champion 2025</div>
+      <div class="cred-org">IBM · AI Content Contributor</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">🌟</span>
+      <div class="cred-title">TEDx Speaker</div>
+      <div class="cred-org">TED · Chennai & Multiple Stages</div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH STATS -->
+<section class="reveal">
+  <div class="research-bar">
+    <div class="research-cell">
+      <div class="research-num">150+</div>
+      <div class="research-label">Research Papers</div>
+    </div>
+    <div class="research-cell">
+      <div class="research-num">1,304</div>
+      <div class="research-label">Citations</div>
+    </div>
+    <div class="research-cell">
+      <div class="research-num">H-18</div>
+      <div class="research-label">H-Index</div>
+    </div>
+    <div class="research-cell">
+      <div class="research-num">I-38</div>
+      <div class="research-label">i10-Index</div>
+    </div>
+    <div class="research-cell">
+      <div class="research-num">Ph.D</div>
+      <div class="research-label">Doctoral Degree</div>
+    </div>
+    <div class="research-cell">
+      <div class="research-num">8+</div>
+      <div class="research-label">PhD Students Supervised</div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section id="books" class="reveal">
+  <div class="section-header">
+    <span class="section-number">02</span>
+    <span class="section-title">Books Authored / Co-Authored</span>
+  </div>
+  <div class="books-layout">
+    <div class="books-sidebar">
+      <h2>54+</h2>
+      <p style="font-size:13px; opacity:0.7; line-height:1.8; margin-bottom:32px;">Books published with the world's most respected academic and technical publishers — actively used in university curricula and corporate training globally.</p>
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <span style="font-size:11px; opacity:0.5; letter-spacing:0.1em; text-transform:uppercase; border-top:1px solid rgba(255,255,255,0.1); padding-top:8px;">Publishers Include</span>
+        <span style="font-size:13px; color:var(--gold-light);">Wiley</span>
+        <span style="font-size:13px; color:var(--gold-light);">Taylor & Francis / CRC Press</span>
+        <span style="font-size:13px; color:var(--gold-light);">Oxford University Press</span>
+        <span style="font-size:13px; color:var(--gold-light);">PHI Learning</span>
+        <span style="font-size:13px; color:var(--gold-light);">IET Press</span>
+        <span style="font-size:13px; color:var(--gold-light);">Narosa / Alpha Science UK</span>
+        <span style="font-size:13px; color:var(--gold-light);">Elsevier (Chapters)</span>
+        <span style="font-size:13px; color:var(--gold-light);">Springer</span>
+      </div>
+    </div>
+    <div class="books-list">
+      <div class="book-item">
+        <div class="book-title">Advanced Deep Learning</div>
+        <span class="book-publisher">Wiley · 2025</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Internet of Things — 3rd Edition</div>
+        <span class="book-publisher">Wiley · 2025</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Natural Language Processing</div>
+        <span class="book-publisher">Oxford · 2024</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Design Thinking</div>
+        <span class="book-publisher">PHI · 2025</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Machine Learning: A Comprehensive Beginner's Guide</div>
+        <span class="book-publisher">CRC Press · 2024</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Python — A Practical Learning Approach</div>
+        <span class="book-publisher">CRC Press · 2024</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Machine Learning with oneAPI</div>
+        <span class="book-publisher">CRC Press · 2023</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Image Processing</div>
+        <span class="book-publisher">CRC Press · 2023</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Deep Learning — A Comprehensive Learning</div>
+        <span class="book-publisher">CRC Press</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Data Structures Using Python</div>
+        <span class="book-publisher">Oxford · 2020</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">Cyber Security in Banking</div>
+        <span class="book-publisher">IET Press · 2026</span>
+      </div>
+      <div class="book-item">
+        <div class="book-title">+ 43 More Titles Across All Key CS Domains</div>
+        <span class="book-publisher">Multiple Publishers</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PATENTS -->
+<section id="patents" class="reveal">
+  <div class="section-header">
+    <span class="section-number">03</span>
+    <span class="section-title">Patents & Inventions</span>
+  </div>
+  <div class="patents-section">
+    <div class="patent-box">
+      <div class="patent-num">14</div>
+      <div class="patent-label">Patents Granted<br>Australia & India</div>
+    </div>
+    <div class="patent-box">
+      <div class="patent-num">27</div>
+      <div class="patent-label">Patents<br>Currently In Process</div>
+    </div>
+    <div class="patent-box">
+      <div style="font-size:13px; line-height:1.8; opacity:0.7; margin-bottom:24px;">Inventions span AI-enabled safety systems, IoT healthcare, autonomous agricultural systems, multi-agent AI orchestration, wearable tech, and smart mobility solutions.</div>
+      <div class="patent-label" style="opacity:1;">+ Inventor Award — Intellectual Ventures Ltd.</div>
+    </div>
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+<section>
+  <div class="youtube-block">
+    <div>
+      <p style="font-size:11px; letter-spacing:0.2em; text-transform:uppercase; opacity:0.5; margin-bottom:16px;">YouTube Channel</p>
+      <div class="yt-big">7M+</div>
+      <p style="font-family:'DM Mono'; font-size:13px; opacity:0.7; margin-top:16px; max-width:320px; line-height:1.8;">
+        youtube.com/c/shriramvasudevan<br>
+        <span style="opacity:0.5; font-size:11px;">AI · GenAI · Python · IoT · Agentic Systems</span>
+      </p>
+    </div>
+    <div class="yt-details">
+      <div class="yt-stat">
+        <div class="yt-stat-val">54K+</div>
+        <div class="yt-stat-key">Subscribers</div>
+      </div>
+      <div class="yt-stat">
+        <div class="yt-stat-val">1,700+</div>
+        <div class="yt-stat-key">Videos Uploaded · Zero Copyright Strikes</div>
+      </div>
+      <div class="yt-stat">
+        <div class="yt-stat-val">2,57,000</div>
+        <div class="yt-stat-key">Watch Hours</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKING -->
+<section id="speaking" class="reveal">
+  <div class="section-header">
+    <span class="section-number">04</span>
+    <span class="section-title">Keynotes, Panels & Speaking Engagements</span>
+  </div>
+  <div class="speaking-marquee">
+    <div class="speaking-row">
+      <span class="speaking-tag featured">TEDx Chennai</span>
+      <span class="speaking-tag featured">IIT Madras</span>
+      <span class="speaking-tag featured">IIT Kanpur</span>
+      <span class="speaking-tag featured">IIT Kharagpur</span>
+      <span class="speaking-tag">IIM Amritsar</span>
+      <span class="speaking-tag">IIM Kashipur</span>
+      <span class="speaking-tag">NIT Trichy</span>
+      <span class="speaking-tag">NIT Calicut</span>
+      <span class="speaking-tag">NIT Rourkela</span>
+      <span class="speaking-tag">AWS Summit Bengaluru</span>
+      <span class="speaking-tag">AWS Summit Mumbai</span>
+      <span class="speaking-tag featured">Google.org Impact Summit APAC 2026</span>
+      <span class="speaking-tag">Intel AI Summit — TCS Pune</span>
+      <span class="speaking-tag">CISCO TAC TECH Horizon</span>
+      <span class="speaking-tag">TechXConf Asia</span>
+      <span class="speaking-tag">DataHack Summit 2024</span>
+      <span class="speaking-tag">MLDS 2025</span>
+      <span class="speaking-tag">SaaS.Connect</span>
+      <span class="speaking-tag featured">Taylors University Malaysia (Only Indian Invited)</span>
+      <span class="speaking-tag">BITS Pilani Dubai</span>
+      <span class="speaking-tag">Karlsruhe University Germany</span>
+      <span class="speaking-tag">CNBC TV18 India Risk Awards</span>
+      <span class="speaking-tag">IEEE TEMS — IEEE Flagship</span>
+      <span class="speaking-tag">Rakuten Product Conference</span>
+      <span class="speaking-tag">AI Systems Engineering Summit 2026</span>
+      <span class="speaking-tag">National Industry–Academia Conclave 2026</span>
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMIA -->
+<section id="academia" class="reveal">
+  <div class="section-header">
+    <span class="section-number">05</span>
+    <span class="section-title">Academic Appointments</span>
+  </div>
+  <div class="credentials-grid" style="grid-template-columns: repeat(2,1fr);">
+    <div class="credential-card">
+      <span class="cred-icon">🎓</span>
+      <div class="cred-title">Adjunct Professor</div>
+      <div class="cred-org">Taylor's University, Malaysia — QS Asia Top 30</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">🏛️</span>
+      <div class="cred-title">Visiting Professor</div>
+      <div class="cred-org">Great Lakes Institute of Management — NIRF #34</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">🔬</span>
+      <div class="cred-title">Former Adjunct — NIT Karnataka Suratkal</div>
+      <div class="cred-org">National Institute of Technology — NIRF #12</div>
+    </div>
+    <div class="credential-card">
+      <span class="cred-icon">🏆</span>
+      <div class="cred-title">Senior Manager — Accenture Solutions</div>
+      <div class="cred-org">Packaged App Development · Level 6 · Agentic AI Lead</div>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN SOURCE PROJECTS -->
+<section id="projects" class="reveal">
+  <div class="section-header">
+    <span class="section-number">06</span>
+    <span class="section-title">Open Source & Projects</span>
+  </div>
+  <div class="projects-grid">
+    <a class="project-card" href="https://github.com/shriramkv/agentsmd-lint" target="_blank" rel="noopener">
+      <span class="proj-badge">AAIF · Linux Foundation</span>
+      <div class="proj-top">
+        <div class="proj-name">agentsmd-lint</div>
+        <span class="proj-arrow">↗</span>
+      </div>
+      <p class="proj-desc">A linter and scaffolder for AGENTS.md files. Optimises agent instructions for signal density — flagging vague guidance, README duplication and generated bloat that degrade coding-agent performance.</p>
+      <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">CLI</span><span class="proj-tag">GitHub Action</span><span class="proj-tag">MIT</span></div>
+    </a>
+    <a class="project-card" href="https://github.com/shriramkv/mcp-guardrail-gateway" target="_blank" rel="noopener">
+      <span class="proj-badge">Model Context Protocol</span>
+      <div class="proj-top">
+        <div class="proj-name">mcp-guardrail-gateway</div>
+        <span class="proj-arrow">↗</span>
+      </div>
+      <p class="proj-desc">A guardrail gateway for Model Context Protocol servers — adding a policy and safety layer between agents and tools.</p>
+      <div class="proj-tags"><span class="proj-tag">MCP</span><span class="proj-tag">Agentic AI</span><span class="proj-tag">Guardrails</span></div>
+    </a>
+    <a class="project-card" href="https://github.com/shriramkv/mcp-beyond-tools" target="_blank" rel="noopener">
+      <span class="proj-badge">Model Context Protocol</span>
+      <div class="proj-top">
+        <div class="proj-name">mcp-beyond-tools</div>
+        <span class="proj-arrow">↗</span>
+      </div>
+      <p class="proj-desc">Exploring MCP beyond simple tool calls — resources, prompts and richer server capabilities for real agentic workflows.</p>
+      <div class="proj-tags"><span class="proj-tag">MCP</span><span class="proj-tag">Reference</span><span class="proj-tag">Open Source</span></div>
+    </a>
+    <a class="project-card" href="https://github.com/shriramkv" target="_blank" rel="noopener">
+      <div class="proj-top">
+        <div class="proj-name">More on GitHub</div>
+        <span class="proj-arrow">↗</span>
+      </div>
+      <p class="proj-desc">Repositories spanning Agentic AI, MCP, GenAI education and embedded systems. Follow along at @shriramkv.</p>
+      <div class="proj-tags"><span class="proj-tag">@shriramkv</span></div>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER CTA -->
+<section class="reveal">
+  <div class="footer-cta">
+    <div>
+      <div class="footer-heading">Let's build<br><em>the future</em><br>of AI together.</div>
+      <p style="font-size:12px; opacity:0.5; margin-top:20px; max-width:400px; line-height:1.8;">Open to collaborations, speaking engagements, co-authorship, enterprise AI consulting, and advisory roles.</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:shriramkv@gmail.com" class="footer-link primary">✉ shriramkv@gmail.com</a>
+      <a href="https://www.linkedin.com/in/shriramkvasudevan/" class="footer-link" target="_blank">🔗 LinkedIn Profile</a>
+      <a href="https://www.youtube.com/c/shriramvasudevan" class="footer-link" target="_blank">▶ YouTube Channel</a>
+    </div>
+  </div>
+</section>
+
+<div style="padding:20px 60px; border-top:1px solid var(--border); display:flex; justify-content:space-between; font-size:10px; letter-spacing:0.15em; text-transform:uppercase; opacity:0.4;">
+  <span>Shriram Kris Vasudevan © 2026</span>
+  <span>Coimbatore, India · Global Presence</span>
+</div>
+
+
+<button id="toTop" aria-label="Back to top">↑</button>
+<script>
+(function () {
+  var nav = document.getElementById('siteNav');
+  var toTop = document.getElementById('toTop');
+  function onScroll() {
+    var y = window.scrollY || document.documentElement.scrollTop;
+    if (nav) nav.classList.toggle('visible', y > 480);
+    if (toTop) toTop.classList.toggle('show', y > 800);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  if (toTop) toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Reveal on scroll
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+
+  // Count-up stats
+  function animateCount(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var suffix = el.getAttribute('data-suffix') || '';
+    if (reduce) { el.textContent = target + suffix; return; }
+    var start = null, dur = 1400;
+    function step(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('[data-count]');
+  if ('IntersectionObserver' in window) {
+    var co = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { animateCount(e.target); co.unobserve(e.target); }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(function (el) { co.observe(el); });
+  } else {
+    counters.forEach(animateCount);
+  }
+})();
+</script>
+</body>
+</html>
